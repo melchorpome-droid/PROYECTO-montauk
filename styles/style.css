@@ -1,110 +1,279 @@
+:root {
+    --ink: #090909;
+    --paper: #efede7;
+    --muted: #a7a7a0;
+    --line: rgba(255, 255, 255, 0.14);
+    --red: #b93232;
+}
 
-/*
-ESTILOS GENERALES
-*/
+* {
+    box-sizing: border-box;
+}
 
-/*Configuración de toda la página*/
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     margin: 0;
-    font-family: Arial, sans-serif;
+    background: var(--ink);
+    color: var(--paper);
+    font-family: Arial, Helvetica, sans-serif;
+    -webkit-font-smoothing: antialiased;
 }
 
-/*Títulos*/
-h1, h2, h3 {
-    margin-top: 0;
+body.menu-open {
+    overflow: hidden;
 }
 
-/*Párrafos*/
-p {
-    line-height: 1.6;
-}
-
-/*Imágenes*/
 img {
     max-width: 100%;
     display: block;
 }
 
-/*Enlaces*/
 a {
+    color: inherit;
     text-decoration: none;
 }
 
+button {
+    font: inherit;
+}
 
-/*
-ENCABEZADO
-*/
-
-header {
-    background-color: white;
-
-    /*Distribución de elementos*/
+.site-header {
+    position: fixed;
+    z-index: 100;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 76px;
     display: flex;
+    align-items: center;
     justify-content: space-between;
-    align-items: center;
-
-    /*Espaciado*/
-    padding: 15px;
+    padding: 0 4.5vw;
+    border-bottom: 1px solid transparent;
+    transition: background 0.35s ease, border-color 0.35s ease;
 }
 
-/*Imagen del logo*/
-header img {
-    width: 65px;
-    height: auto;
+.site-header.scrolled {
+    background: rgba(9, 9, 9, 0.92);
+    border-color: var(--line);
+    backdrop-filter: blur(12px);
 }
 
-/*Navegación*/
-nav {
+.brand {
     display: flex;
     align-items: center;
-    gap: 25px;
+    gap: 12px;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.12em;
 }
 
-/*Enlaces del navegador*/
-nav a {
-    color: blue;
+.brand img {
+    width: 38px;
+    height: 38px;
+    object-fit: cover;
+    border: 1px solid var(--line);
+    filter: grayscale(1);
 }
 
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 34px;
+}
 
-/*
-PIE DE PÁGINA
-*/
+.main-nav a {
+    position: relative;
+    color: #d4d3cd;
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.main-nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -7px;
+    width: 100%;
+    height: 1px;
+    background: var(--paper);
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.25s ease;
+}
+
+.main-nav a:hover::after,
+.main-nav a.active::after {
+    transform: scaleX(1);
+    transform-origin: left;
+}
+
+.menu-toggle {
+    display: none;
+    width: 42px;
+    height: 42px;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 22px;
+    height: 1px;
+    margin: 6px auto;
+    background: white;
+    transition: transform 0.25s ease;
+}
+
+.section {
+    padding: 140px 8vw;
+}
+
+.section-heading,
+.gallery-heading {
+    max-width: 900px;
+}
+
+.section-number,
+.eyebrow {
+    margin: 0 0 24px;
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+}
+
+h1,
+h2,
+h3,
+p {
+    margin-top: 0;
+}
+
+.section h2 {
+    margin-bottom: 0;
+    font-size: clamp(42px, 6vw, 88px);
+    line-height: 0.98;
+    letter-spacing: -0.055em;
+}
+
+.primary-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 32px;
+    padding: 17px 21px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    transition: background 0.25s ease, color 0.25s ease;
+}
+
+.primary-button:hover {
+    background: var(--paper);
+    color: var(--ink);
+}
+
+.primary-button.light {
+    border-color: rgba(9, 9, 9, 0.4);
+}
+
+.primary-button.light:hover {
+    background: var(--ink);
+    color: var(--paper);
+}
+
+.reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.75s ease, transform 0.75s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
 
 footer {
-    background-color: white;
-    color: pink;
-    text-align: center;
-    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    padding: 28px 4.5vw;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
 }
 
-
-/*
-ESTILOS GENERALES DE LAS SECCIONES
-*/
-
-/*Espaciado general*/
-section {
-    padding: 40px;
+footer p {
+    margin: 0;
 }
 
-/*Títulos de las secciones*/
-section h2 {
-    margin-bottom: 20px;
-}
+@media (max-width: 768px) {
+    .site-header {
+        height: 68px;
+        padding: 0 20px;
+    }
 
-/*Listas*/
-ul {
-    padding-left: 20px;
-    line-height: 1.8;
-}
+    .brand span {
+        max-width: 160px;
+    }
 
-/*Fragmentos de código*/
-pre {
-    overflow-x: auto;
-    padding: 20px;
-    border-radius: 10px;
-}
+    .menu-toggle {
+        display: block;
+    }
 
-code {
-    font-family: monospace;
+    .main-nav {
+        position: fixed;
+        inset: 68px 0 auto;
+        height: calc(100vh - 68px);
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 28px;
+        padding: 48px 24px;
+        background: rgba(9, 9, 9, 0.98);
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-12px);
+        transition: opacity 0.25s ease, visibility 0.25s ease, transform 0.25s ease;
+    }
+
+    .main-nav.open {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+
+    .main-nav a {
+        font-size: 24px;
+    }
+
+    .menu-toggle[aria-expanded="true"] span:first-child {
+        transform: translateY(3.5px) rotate(45deg);
+    }
+
+    .menu-toggle[aria-expanded="true"] span:last-child {
+        transform: translateY(-3.5px) rotate(-45deg);
+    }
+
+    .section {
+        padding: 90px 24px;
+    }
+
+    .section h2 {
+        font-size: clamp(38px, 13vw, 58px);
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 8px;
+        padding: 24px;
+    }
 }

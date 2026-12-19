@@ -3,348 +3,162 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!--Encabezado de la página-->
-    <title>Nombre del Proyecto</title>
+    <meta name="theme-color" content="#090909">
+    <title>PROYECTO MONTAUK | Terror en Roblox</title>
+    <meta name="description" content="Una experiencia de terror psicológico y analógico en Roblox. Explora el complejo Montauk, descubre archivos prohibidos y enfrenta criaturas desconocidas.">
 
-    <!--Estilo de la página web-->
     <link rel="stylesheet" href="styles/style.css">
     <link rel="stylesheet" href="styles/personalized.css">
 </head>
-
-<!--
-Dentro del body va a ir la estructura de nuestra página web.
-Header es el encabezado
-Mientras cada div es una sección de información.
-Footer es la base de la web.
--->
 <body>
-    <!--Encabezado base-->
-    <header>
-        <!--Logo con redirección-->
-        <a href="https://kiki2010.github.io/clubsteamvcp/">
-            <img src="assets/style/logo.jpg" alt="Club STEAM">
+    <header class="site-header">
+        <a class="brand" href="#inicio" aria-label="Ir al inicio">
+            <img src="assets/style/logo.jpg" alt="Proyecto Montauk">
+            <span>PROYECTO MONTAUK</span>
         </a>
 
-        <!--Título-->
-        <h2>Club STEAM VCP</h2>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+            <span></span>
+            <span></span>
+        </button>
 
-        <!--Navegar entre secciones-->
-        <nav>
-            <a href="#intro">Inicio</a>
-            <a href="#01">Idea</a>
-            <a href="#02">Funcionamiento</a>
-            <a href="#03">Materiales</a>
-            <a href="#04">Tutorial</a>
-            <a href="#05">Galería</a>
-            <a href="#06">Código</a>
-            <a href="#07">Aprendizaje</a>
-            <a href="#08">Mejoras</a>
+        <nav id="main-nav" class="main-nav" aria-label="Navegacion principal">
+            <a href="#historia">Historia</a>
+            <a href="#experiencia">Experiencia</a>
+            <a href="#misterios">Misterios</a>
+            <a href="#galeria">Galería</a>
         </nav>
     </header>
-    
-    <!--Intro del proyecto-->
-    <section id="intro">
-        <!--Foto principal del proyecto-->
-        <div class="intro-image">
-            <img src="assets/project/ft1.jpg" alt="Foto principal">
-        </div>
 
-        <!--Texto que acompaña-->
-        <div class="intro-text">
-            <h1>Título del proyecto</h1>
-            <p> Una breve descripción que explique que hace y que problema busca resolver</p>
-            <p> Desarrollado por: Integrantes del equipo</p>
-            <p> Fecha en formato Día / Mes / Año</p>
-        </div>
-    </section>
-
-    <!--Sección 01 - Idea-->
-    <section id="01">
-        <!--Titulo de la sección-->
-        <div class="idea-title">
-            <p>01 - La Idea</p>
-        </div>
-
-        <!--Creamos un bloque de preguntas-->
-        <div class="idea-grid">
-            <div class="idea-card idea-origin">
-                <h3>Cómo surgió nuestra idea?</h3>
-                <p>Esta es nuestra respuesta :D</p>
-            </div>
-
-            <div class="idea-card idea-problem">
-                <h3>Qué queremos solucionar // Cambios queremos ver?</h3>
-                <p>Esta es la respuesta a la pregunta :D</p>
-            </div>
-
-            <div class="idea-card idea-inspiration">
-                <h3>En qué nos inspiramos?</h3>
-                <p>Esta es nuestra respuesta :D</p>
-
-                <img src="assets/project/ft2.jpg" alt="Imagen de inspiración">
-            </div>
-        </div>
-    </section>
-
-        <!--Sección 02 - Funcionamiento-->
-    <section id="02">
-
-        <div class="function-title">
-            <p>02 - ¿Cómo funciona?</p>
-            <h2>Conozcamos nuestro proyecto</h2>
-        </div>
-
-        <!--Explicación general-->
-        <div class="function-description">
-            <h3>¿Qué hace nuestro proyecto?</h3>
-            <p>Expliquen con sus palabras qué hace y cómo se utiliza.</p>
-        </div>
-
-        <!--Etapas del funcionamiento-->
-        <div class="function-steps">
-            <div class="function-step">
-                <span>01</span>
-                <h3>Entrada</h3>
-                <p>¿Qué necesitamos para comenzar? ¿Qué información o materiales ingresan?</p>
-            </div>
-
-            <div class="function-step">
-                <span>02</span>
-                <h3>Proceso</h3>
-                <p>¿Qué sucede dentro del proyecto? ¿Cómo transforma la información o realiza su tarea?</p>
-            </div>
-
-            <div class="function-step">
-                <span>03</span>
-                <h3>Resultado</h3>
-                <p>¿Qué obtenemos al final? ¿Qué puede hacer nuestro proyecto?</p>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!--Sección 03 - Materiales-->
-    <section id="03">
-        <div class="materials-title">
-            <p>03 - Materiales y herramientas</p>
-            <h2>¿Qué necesitamos para hacerlo?</h2>
-        </div>
-
-        <div class="materials-grid">
-
-            <!--Materiales físicos-->
-            <div class="materials-card">
-                <h3>Materiales</h3>
-                <p>Hagan una lista de los materiales y componentes físicos que utilizaron.</p>
-
-                <ul>
-                    <li>Material 1</li>
-                    <li>Material 2</li>
-                    <li>Material 3</li>
-                </ul>
-            </div>
-
-            <!--Herramientas digitales-->
-            <div class="materials-card">
-                <h3>Herramientas digitales</h3>
-                <p>¿Qué programas, plataformas o aplicaciones utilizaron?</p>
-
-                <ul>
-                    <li>Programa 1</li>
-                    <li>Programa 2</li>
-                    <li>Programa 3</li>
-                </ul>
-            </div>
-
-            <!--Recursos-->
-            <div class="materials-card">
-                <h3>Otros recursos</h3>
-                <p>¿Qué tutoriales, páginas web, libros o personas nos ayudaron?</p>
-            </div>
-
-            <!--Imagen-->
-            <div class="materials-image">
-                <img src="assets/project/ft3.jpg" alt="Materiales utilizados">
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!--Sección 04 - Galería de imágenes-->
-    <section id="04">
-        <div class="gallery-title">
-            <p>04 - Nuestra galería</p>
-            <h2>¡Así fue nuestro proceso!</h2>
-            <p>Un recorrido visual por nuestro proyecto.</p>
-        </div>
-
-        <!--Galería de fotografías-->
-        <div class="gallery-grid">
-
-            <img src="assets/project/ft4.jpg" alt="Fotografía del proyecto">
-            <img src="assets/project/ft5.jpg" alt="Otra fotografía del proyecto">
-            <img src="assets/project/ft6.jpg" alt="Detalle del proyecto">
-            <img src="assets/project/ft7.jpg" alt="Equipo trabajando en el proyecto">
-
-        </div>
-
-    </section>
-
-
-    <!--Sección 05 - Construcción paso a paso-->
-    <section id="05">
-        <div class="tutorial-title">
-            <p>05 - Construcción paso a paso</p>
-            <h2>¿Cómo lo hicimos?</h2>
-        </div>
-
-        <!--Paso 1-->
-        <div class="tutorial-step">
-            <div class="tutorial-number">01</div>
-
-            <div class="tutorial-text">
-                <h3>Comenzamos</h3>
-                <p>Describan qué hicieron primero y cómo prepararon los materiales.</p>
-            </div>
-
-            <div class="tutorial-image">
-                <img src="assets/project/ft8.jpg" alt="Primer paso del proyecto">
-            </div>
-        </div>
-
-        <!--Paso 2-->
-        <div class="tutorial-step">
-            <div class="tutorial-number">02</div>
-
-            <div class="tutorial-text">
-                <h3>Seguimos construyendo</h3>
-                <p>Expliquen cómo continuaron construyendo, diseñando o programando.</p>
-            </div>
-
-            <div class="tutorial-image">
-                <img src="assets/project/ft9.jpg" alt="Segundo paso del proyecto">
-            </div>
-        </div>
-
-        <!--Paso 3-->
-        <div class="tutorial-step">
-            <div class="tutorial-number">03</div>
-
-            <div class="tutorial-text">
-                <h3>¡Lo terminamos!</h3>
-                <p>¿Qué ajustes realizamos? ¿Cómo comprobamos que todo funcionara?</p>
-            </div>
-
-            <div class="tutorial-image">
-                <img src="assets/project/ft10.jpg" alt="Proyecto terminado">
-            </div>
-        </div>
-
-    </section>
-
-
-    <!--Sección 06 - Código y archivos-->
-    <section id="06">
-        <div class="code-title">
-            <p>06 - Código y archivos</p>
-            <h2>Detrás de nuestro proyecto</h2>
-        </div>
-
-        <div class="code-content">
-
-            <div class="code-description">
-                <h3>¿Cómo lo programamos?</h3>
-                <p>Expliquen qué lenguajes, programas o plataformas utilizaron.</p>
-            </div>
-
-            <!--Fragmento de código de ejemplo-->
-            <div class="code-example">
-                <p>Un fragmento de nuestro código:</p>
-
-                <pre><code>// Escribimos aquí un ejemplo de nuestro código
-
-void setup() {
-    // Configuración inicial
-}
-
-void loop() {
-    // Instrucciones del proyecto
-}</code></pre>
-            </div>
-
-            <div class="code-links">
-                <h3>¿Dónde encontrar los archivos?</h3>
-                <p>Agreguen enlaces a repositorios, archivos o recursos.</p>
-
-                <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
-                    Ver nuestro código
+    <main>
+        <section id="inicio" class="hero">
+            <div class="hero-copy reveal">
+                <p class="eyebrow">Expediente 1973 · Clase Omega</p>
+                <h1>PROYECTO<br><span>MONTAUK</span></h1>
+                <p class="hero-lead">
+                    Una experiencia de terror psicológico y analógico dentro de Roblox.
+                </p>
+                <a class="primary-button" href="#historia">
+                    Entrar al expediente
+                    <span aria-hidden="true">↓</span>
                 </a>
             </div>
 
-        </div>
+            <div class="hero-visual reveal">
+                <img src="assets/project/proyecto-montauk.png" alt="Complejo misterioso de Proyecto Montauk">
+                <div class="signal">SIGNAL <span>0X7F</span></div>
+            </div>
+        </section>
 
-    </section>
-
-
-    <!--Sección 07 - Aprendizaje-->
-    <section id="07">
-        <div class="learning-title">
-            <p>07 - Lo que aprendimos</p>
-            <h2>Mucho más que un proyecto</h2>
-        </div>
-
-        <div class="learning-content">
-            <h3>¿Qué aprendimos durante esta experiencia?</h3>
-            <p>¿Qué conocimientos nuevos adquirimos? ¿Qué herramientas aprendimos a utilizar?</p>
-            <h3>¿Qué habilidades desarrollamos?</h3>
-            <p>¿Aprendimos a programar, diseñar, trabajar en equipo o resolver problemas?</p>
-            <h3>¿Qué fue lo que más nos sorprendió?</h3>
-            <p>Compartan el descubrimiento o momento que más les llamó la atención.</p>
-
-        </div>
-
-    </section>
-
-
-    <!--Sección 08 - Mejoras-->
-    <section id="08">
-        <div class="improvements-title">
-            <p>08 - Próximos desafíos</p>
-            <h2>Siempre podemos seguir mejorando</h2>
-        </div>
-
-        <div class="improvements-grid">
-            <div class="improvement-before">
-                <h3>¿Qué dificultades encontramos?</h3>
-                <p>¿Qué problemas aparecieron durante el desarrollo y cómo los resolvimos?</p>
+        <section id="historia" class="story section">
+            <div class="section-heading reveal">
+                <p class="section-number">01 / HISTORIA</p>
+                <h2>El complejo nunca<br>debería haber sido construido.</h2>
             </div>
 
-            <div class="improvement-after">
-                <h3>¿Qué podemos mejorar?</h3>
-                <p>¿Qué nuevas funciones, ideas o características nos gustaría agregar?</p>
+            <div class="story-grid">
+                <p class="story-intro reveal">
+                    En las profundidades de una instalación abandonada, experimentos secretos dieron origen a criaturas que no deberían existir. Ahora, el complejo está activo nuevamente.
+                </p>
+
+                <div class="story-text reveal">
+                    <p>
+                        Los archivos fueron sellados. Las grabaciones fueron destruidas. Las personas que trabajaron allí comenzaron a olvidar.
+                    </p>
+                    <p>
+                        Tú ingresas con una misión: explorar los pabellones, reconstruir los sucesos y descubrir el verdadero propósito del Proyecto Montauk.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="experiencia" class="features section">
+            <div class="section-heading reveal">
+                <p class="section-number">02 / EXPERIENCIA</p>
+                <h2>Nada está ocurriendo<br>por accidente.</h2>
             </div>
 
-        </div>
+            <div class="feature-list">
+                <article class="feature reveal">
+                    <span class="feature-index">01</span>
+                    <div>
+                        <h3>Terror psicológico</h3>
+                        <p>Criaturas, sonidos y situaciones diseñadas para mantenerte bajo una tensión constante.</p>
+                    </div>
+                </article>
 
-    </section>
+                <article class="feature reveal">
+                    <span class="feature-index">02</span>
+                    <div>
+                        <h3>Terror analógico</h3>
+                        <p>Archivos, grabaciones, mensajes y fenómenos extraños que revelan fragmentos de la verdad.</p>
+                    </div>
+                </article>
 
-    <!--Pie de la página-->
+                <article class="feature reveal">
+                    <span class="feature-index">03</span>
+                    <div>
+                        <h3>Exploración</h3>
+                        <p>Recorre pabellones abandonados y zonas cada vez más peligrosas dentro del complejo.</p>
+                    </div>
+                </article>
+
+                <article class="feature reveal">
+                    <span class="feature-index">04</span>
+                    <div>
+                        <h3>Entidades desconocidas</h3>
+                        <p>La instalación no está vacía. Algo observa tu recorrido y puede aparecer en cualquier momento.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="misterios" class="mysteries section">
+            <div class="mystery-image reveal">
+                <img src="assets/project/terror-epico-1.jpeg" alt="Archivo encontrado dentro del complejo">
+            </div>
+
+            <div class="mystery-copy reveal">
+                <p class="section-number">03 / LOS ARCHIVOS</p>
+                <h2>Algunas puertas<br>guardan secretos.</h2>
+                <p>
+                    Cada documento oculto aporta una pieza nueva al rompecabezas. Combina pistas, identifica errores en las grabaciones y reconstruye lo que realmente ocurrió.
+                </p>
+
+                <div class="archive-status">
+                    <span>Documentos recuperados</span>
+                    <strong>?? / ??</strong>
+                </div>
+            </div>
+        </section>
+
+        <section id="galeria" class="gallery section">
+            <div class="section-heading gallery-heading reveal">
+                <p class="section-number">04 / REGISTROS VISUALES</p>
+                <h2>El complejo sigue vigilando.</h2>
+            </div>
+
+            <div class="gallery-grid">
+                <figure class="gallery-item reveal">
+                    <img src="assets/project/complejo-montauk.jpeg" alt="Complejo abandonado de Montauk">
+                    <figcaption>Registro 027 · Nivel inferior</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="final-call section reveal">
+            <p class="eyebrow">Acceso no autorizado registrado</p>
+            <h2>¿Hasta dónde estás dispuesto a llegar?</h2>
+            <p>Descubre la verdad detrás del Proyecto Montauk.</p>
+            <a class="primary-button light" href="#inicio">Volver al inicio <span aria-hidden="true">↑</span></a>
+        </section>
+    </main>
+
     <footer>
-       <p>Creado por Kiki!</p>
-
-       <!--
-       IMPORTANTE, PONER LA FECHA CORRESPONDIENTE
-       ASÍ CONOCEMOS LA ANTIGUEDAD DEL PROYECTO
-       -->
-       <p>Diciembre 2026</p> 
+        <p>PROYECTO MONTAUK</p>
+        <p>Experiencia de terror en Roblox · 2026</p>
     </footer>
 
-    <!--JavaScript del proyecto-->
     <script src="scripts/script.js"></script>
 </body>
-
 </html>
